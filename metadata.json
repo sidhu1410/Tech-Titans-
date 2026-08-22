@@ -1,0 +1,6 @@
+{
+  "name": "Nagarik Seva - Civic Issue Reporting & Resolution System",
+  "description": "A responsive, multilingual civic issue reporting and authority management platform featuring GPS-enabled camera capture, 3-tier intelligent priority validation, crowd impact detection, live mapping, and citizen verification.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
